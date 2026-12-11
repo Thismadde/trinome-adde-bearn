@@ -148,6 +148,7 @@ public class Plateau {
 		//on l'ajoute a la liste
 		pionsr.add(p);
 		//etc
+		
 		Cube p2 = new Cube(false, new Integer[]{1, 3}, "rouge", false);
 		pionsr.add(p2);
 		Cube p3 = new Cube(false, new Integer[]{1, 9}, "rouge", false);
@@ -170,7 +171,6 @@ public class Plateau {
 		pionsr.add(p12);
 		Pyramide p13 = new Pyramide(false, new Integer[]{2, 11}, "rouge", false);
 		pionsr.add(p13);
-
 		Cube vp = new Cube(false, new Integer[]{9, 1}, "vert", false);
 		pionsv.add(vp);
 		Cube vp2 = new Cube(false, new Integer[]{11, 3}, "vert", false);
@@ -248,7 +248,7 @@ public class Plateau {
 		} catch (IOException e) {
 		}
 	}
-
+	
 	public boolean reload() {   //tres peu modulable il me semble mais bon
 		try {
 			BufferedReader br = new BufferedReader(new FileReader("SaveFile_" + pseudo1 + "_" + pseudo2));  //d'abord on essaie d'ouvrir le fichier aux noms des joueurs, d'ou le try
